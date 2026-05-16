@@ -23,7 +23,7 @@ img { max-width: 100%; display: block; }
 .hero { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(340px, .92fr); gap: clamp(28px, 5vw, 72px); align-items: center; padding: clamp(48px, 8vw, 96px) clamp(20px, 5vw, 72px) 34px; max-width: 1280px; margin: 0 auto; }
 .eyebrow { display: inline-flex; width: fit-content; align-items: center; gap: 8px; color: var(--brand); background: rgba(16,185,129,.12); border: 1px solid rgba(16,185,129,.20); padding: 8px 12px; border-radius: 999px; font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; }
 h1, h2, h3, p { margin-top: 0; }
-h1 { font-size: clamp(42px, 7vw, 78px); line-height: .94; letter-spacing: -.07em; margin: 18px 0 20px; }
+h1 { font-size: clamp(38px, 6vw, 68px); line-height: .98; letter-spacing: -.065em; margin: 18px 0 20px; }
 .lead { font-size: clamp(18px, 2vw, 23px); line-height: 1.55; color: var(--muted); max-width: 690px; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 30px 0 22px; }
 .btn { display: inline-flex; justify-content: center; align-items: center; min-height: 52px; padding: 0 22px; border-radius: 999px; font-weight: 900; text-decoration: none; border: 0; cursor: pointer; font-size: 15px; }
